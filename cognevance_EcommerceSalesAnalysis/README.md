@@ -53,5 +53,4 @@ erDiagram
 - [Business insights](reports/business_insights.md)
 - [Query explanations and outputs](reports/query_explanations.md)
 
-## Author
-**Your Name** · [LinkedIn](https://linkedin.com/in/your-profile)
+
