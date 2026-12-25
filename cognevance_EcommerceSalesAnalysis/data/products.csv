@@ -1,0 +1,37 @@
+product_id,product_name,category_id,unit_price,cost_price,stock_qty
+1,Wireless Earbuds,1,2499,2139,17
+2,Smartphone 5G,1,18999,16070,130
+3,Laptop 14 inch,1,52999,47576,57
+4,Smart Watch,1,3999,3408,284
+5,Bluetooth Speaker,1,1799,1639,221
+6,Power Bank 20000mAh,1,1499,1374,52
+7,Men's Cotton Shirt,2,999,706,263
+8,Women's Kurti,2,1199,755,292
+9,Running Shoes,2,2799,1988,284
+10,Denim Jeans,2,1599,1065,234
+11,Leather Wallet,2,699,442,8
+12,Mixer Grinder,3,3299,1974,86
+13,Non-stick Cookware Set,3,2199,1342,179
+14,Bedsheet Set,3,1099,763,115
+15,LED Desk Lamp,3,799,446,177
+16,Air Fryer,3,6499,4741,199
+17,SQL Practice Guide,4,549,401,181
+18,Data Analytics Handbook,4,799,503,27
+19,Mystery Novel,4,349,211,279
+20,Children's Story Set,4,449,326,198
+21,Face Serum,5,599,440,155
+22,Hair Dryer,5,1299,759,190
+23,Sunscreen SPF 50,5,449,285,40
+24,Perfume 100ml,5,1499,1111,121
+25,Yoga Mat,6,899,535,45
+26,Cricket Bat,6,2299,1331,56
+27,Badminton Set,6,1199,808,237
+28,Dumbbell Pair,6,1899,1183,191
+29,Basmati Rice 5kg,7,649,466,186
+30,Dry Fruits Box,7,999,707,141
+31,Green Tea Pack,7,299,182,41
+32,Cold Pressed Oil 1L,7,399,251,92
+33,Building Blocks Set,8,899,578,130
+34,Remote Control Car,8,1599,1147,199
+35,Board Game,8,699,487,290
+36,Puzzle Kit,8,399,282,171

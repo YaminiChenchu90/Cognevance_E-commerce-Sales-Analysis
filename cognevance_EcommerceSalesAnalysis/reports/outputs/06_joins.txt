@@ -1,0 +1,48 @@
+=== Q10: INNER JOIN ===
++----------+------------+---------------+------------------+----------+
+| order_id | order_date | customer_name | payment_method   | amount   |
++----------+------------+---------------+------------------+----------+
+|     2778 | 2025-11-13 | Karthik Reddy | Cash on Delivery | 57297.15 |
+|     1607 | 2024-10-17 | Aditya Patel  | Cash on Delivery | 56998.00 |
+|     1299 | 2024-06-15 | Nikhil Joshi  | UPI              | 56402.15 |
+|     1779 | 2024-12-08 | Sai Das       | Net Banking      | 55905.30 |
+|     1837 | 2024-12-28 | Rohan Joshi   | UPI              | 55666.10 |
+|     2714 | 2025-10-30 | Neha Joshi    | Cash on Delivery | 55498.00 |
+|     2796 | 2025-11-16 | Rahul Sharma  | Debit Card       | 55176.35 |
+|     2478 | 2025-09-02 | Nikhil Joshi  | Cash on Delivery | 54978.10 |
+|     1080 | 2024-02-12 | Rohan Singh   | UPI              | 54967.05 |
+|     1114 | 2024-03-02 | Lakshmi Rao   | Cash on Delivery | 54498.00 |
++----------+------------+---------------+------------------+----------+
+
+=== Q11: LEFT JOIN ===
++-------------+---------------+-----------+-------------+
+| customer_id | customer_name | city      | signup_date |
++-------------+---------------+-----------+-------------+
+|         247 | Meera Khan    | Mumbai    | 2023-10-11  |
+|         246 | Sai Rao       | Kochi     | 2023-11-07  |
+|         250 | Sai Reddy     | Pune      | 2024-03-28  |
+|         238 | Rahul Sharma  | Bengaluru | 2024-05-01  |
+|         240 | Sai Rao       | Pune      | 2024-06-18  |
+|         241 | Ananya Das    | New Delhi | 2024-07-21  |
+|         248 | Kavya Reddy   | Pune      | 2024-10-10  |
+|         244 | Sneha Sharma  | Mumbai    | 2024-10-27  |
+|         239 | Neha Khan     | Kochi     | 2024-11-13  |
+|         237 | Sneha Gupta   | Jaipur    | 2024-12-01  |
+|          37 | Vivaan Mehta  | New Delhi | 2025-04-22  |
+|         249 | Aarav Joshi   | Hyderabad | 2025-05-01  |
+|         242 | Kavya Gupta   | Ahmedabad | 2025-06-14  |
+|          59 | Nikhil Rao    | Mumbai    | 2025-08-08  |
+|         243 | Karthik Khan  | Mumbai    | 2025-09-02  |
+|         236 | Sai Reddy     | Bengaluru | 2025-09-16  |
+|         245 | Priya Singh   | Kochi     | 2025-09-19  |
+|          77 | Vivaan Nair   | Mumbai    | 2025-09-23  |
+|          22 | Aditya Reddy  | New Delhi | 2025-10-13  |
++-------------+---------------+-----------+-------------+
+
+=== Q12: RIGHT JOIN ===
++------------+--------------+-----------+
+| product_id | product_name | stock_qty |
++------------+--------------+-----------+
+|         35 | Board Game   |       290 |
+|         36 | Puzzle Kit   |       171 |
++------------+--------------+-----------+
